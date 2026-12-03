@@ -1,24 +1,95 @@
 # Indian E-Commerce Transaction Analysis
 
-Exploratory Data Analysis capstone project using Databricks, Apache Spark (PySpark), Python and Matplotlib.
+## Project Overview
 
-## Dataset
-- Approximately 2,000,000 transactions
-- Analysis period: January 2022 – December 2024
-- Original dataset: 30 columns
-- Cleaned dataset: 46 columns
+This project focuses on exploratory data analysis (EDA) of a large-scale Indian e-commerce transaction dataset containing approximately 2 million records covering the period from January 2022 to December 2024.
 
-## Project structure
-- `data/raw/` – original source dataset (kept outside GitHub if it exceeds repository limits).
-- `data/processed/` – cleaned dataset (kept outside GitHub if it exceeds repository limits).
-- `data/quality/` – data-quality summary and validation outputs.
-- `scripts/` – data cleaning and preparation scripts.
-- `notebooks/` – individual analysis notebooks and integrated master notebook.
-- `visualizations/` – report-ready charts.
-- `reports/` – data cleaning report, EDA report and executive summary.
+The objective is to analyze transaction patterns, customer behaviour, product category performance, delivery operations, payment preferences, and return trends to identify meaningful business insights.
 
-## Team contribution
-Members should add their completed notebooks and outputs to the corresponding folders. Coordinate before editing shared integration files.
+## Objectives
 
-## Large data files
-Large CSV/Parquet datasets should remain in the team's approved shared storage or Databricks Volume. Do not commit large datasets or credentials to GitHub. Add the shared dataset access instructions for the team before publishing.
+- Analyze overall transaction and return patterns.
+- Evaluate delivery performance and delays.
+- Examine payment method distribution and adoption.
+- Study regional transaction and revenue distribution.
+- Compare product category performance.
+- Analyze customer behaviour and time-based trends.
+- Identify data quality issues and anomalies.
+- Derive actionable business recommendations from the findings.
+
+## Dataset Overview
+
+| Attribute | Description |
+|---|---|
+| Domain | Indian E-Commerce |
+| Approximate Records | 2,000,000 |
+| Original Attributes | 30 |
+| Time Period | January 2022 – December 2024 |
+| Data Format | CSV |
+
+The dataset contains transaction, product, customer, payment, delivery, rating, and return-related information.
+
+**Note:** Dataset files are maintained separately and are not included in this GitHub repository because of their large file size.
+
+## Technology Stack
+
+- Python
+- Apache Spark (PySpark)
+- Databricks
+- Pandas
+- Matplotlib
+- Git and GitHub
+
+## Project Structure
+
+```text
+EDA_CAPSTONE/
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── quality/
+│
+├── scripts/
+│
+├── notebooks/
+│
+├── visualizations/
+│
+├── reports/
+│
+├── README.md
+└── .gitignore
+```
+
+## Exploratory Data Analysis Modules
+
+1. Return Analysis
+2. Delivery Performance Analysis
+3. Payment Analysis
+4. Regional Analysis
+5. Category Performance Analysis
+6. Customer and Time-Based Analysis
+7. Time Series and Seasonality
+8. Outliers and Data Anomalies
+
+## Project Deliverables
+
+- Data cleaning and preprocessing script
+- Cleaned transaction dataset
+- Data quality summary
+- Exploratory data analysis notebooks
+- Data visualizations
+- Data Cleaning Report
+- Exploratory Data Analysis Report
+- Executive Summary
+
+## Team Project
+
+This project is developed collaboratively as part of the PG-DBDA programme at C-DAC.
+
+---
+
+**Project:** Indian E-Commerce Transaction Analysis  
+**Course:** PG-DBDA  
+**Institute:** C-DAC
