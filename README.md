@@ -6,7 +6,7 @@ This project focuses on exploratory data analysis (EDA) of a large-scale Indian 
 
 The objective is to analyze transaction patterns, customer behaviour, product category performance, delivery operations, payment preferences, and return trends to identify meaningful business insights.
 
-## Objectives
+# Objectives
 
 - Analyze overall transaction and return patterns.
 - Evaluate delivery performance and delays.
